@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.ipynb text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+
+# Treat data + binary as binary
+*.csv binary
+*.parquet binary
+*.pkl binary
+*.png binary
+*.jpg binary
+*.zip binary

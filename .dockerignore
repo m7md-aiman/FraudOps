@@ -1,0 +1,19 @@
+# Keep the build context small — ACR uploads it before building.
+.venv/
+mlruns/
+mlflow.db
+data/raw/
+data/processed/
+notebooks/
+reports/
+tests/
+.pytest_cache/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+docker-compose.yml
+vm_setup.sh
+rewrite_artifact_paths.py
+README.md
